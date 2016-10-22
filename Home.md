@@ -148,7 +148,7 @@ $ cat master_file
  more and more tests
 
 
-If you **want **to reset the contents of your files use and **erase (overwrite)** everything you have done, use:
+If you **want** to reset the contents of your files use and **erase (overwrite)** everything you have done, use:
 
 $ git reset --hard HEAD^
 
